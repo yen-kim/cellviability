@@ -1,0 +1,51 @@
+Package: cellviability
+Title: Tools for Cell Viability Analysis
+Version: 0.1.0
+Authors@R:
+    c(
+      person(
+        given = "Yen",
+        family = "Thi-Kim Nguyen",
+        email = "ntkyen.hcmus@gmail.com",
+        role = c("aut", "cre", "cph"),
+        comment = c(
+          ORCID = "0000-0001-7111-031X"
+        )
+      ),
+      person(
+        given = "Truc-Ly",
+        family = "Le-Huynh",
+        email = "trucly.lehuynh@gmail.com",
+        role = "aut",
+        comment = c(
+          ORCID = "0000-0002-5227-2185"
+        )
+      ),
+      person(
+        given = "Kim",
+        family = "Theilgaard-Monch",
+        role = "aut"
+      )
+    )
+Description:
+    Tools for the analysis of cell viability experiments, including
+    dose-response curve fitting, IC50 estimation, visualization of
+    fitted viability curves, statistical comparison between treatment
+    groups, and drug-combination synergy analysis using multiple
+    scoring methods.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.1.0)
+Imports:
+    drc,
+    ggplot2,
+    ggprism,
+    scales,
+    synergyfinder
+Suggests:
+    testthat (>= 3.0.0)
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.0.0
+Config/testthat/edition: 3
