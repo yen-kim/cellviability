@@ -1,4 +1,5 @@
 ---
+output: github_document
 editor_options: 
   markdown: 
     wrap: 72
