@@ -15,7 +15,7 @@ authors:
   - family-names: Theilgaard-Monch
     given-names: Kim
 
-version: 0.1.2
+version: 0.1.3
 
 repository-code: https://github.com/yen-kim/cellviability
 license: MIT
