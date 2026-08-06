@@ -20,11 +20,11 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 
-[![R-CMD-check](https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg)](https-kim/cellviability/actions/workflows/R-CMD-check.yaml)
-[![Lifecycle:
-experimental](https://img.shields.io/badge/lifecycle-experimental-orangeb.org/articles/stages.html)
+<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg>](<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml>)
 
-<!-- Add Zenodo badge after first release -->
+<https://img.shields.io/badge/lifecycle-experimental-orange.svg>](<https://lifecycle.r-lib.org/articles/stages.html>)
+
+<https://zenodo.org/badge/DOI/10.5281/zenodo.21820265.svg>](<https://doi.org/10.5281/zenodo.21820265>)
 
 <!-- badges: end -->
 
@@ -231,12 +231,12 @@ synergy_res$plot_zip
 
 ## Citation
 
-If you use `cellviability` in published work, please cite:
+If you use `cellviability` in your research, please cite:
 
-``` text
-Nguyen TKY. cellviability: Tools for Cell Viability Analysis.
-Zenodo. DOI: XXXX
-```
+> Nguyen YTK, Le-Huynh TL, Theilgaard-Monch K.\
+> cellviability: Tools for Cell Viability Analysis.\
+> Zenodo.\
+> <https://doi.org/10.5281/zenodo.21820265>
 
 The DOI will be added after the first Zenodo release.
 
@@ -249,4 +249,3 @@ MIT License.
 This R package was produced with support from the [Copenhagen
 University](https://www.ku.dk/en) through the [DISCOVER PhD
 program](https://discover.ku.dk).
-
