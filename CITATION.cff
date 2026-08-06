@@ -4,7 +4,7 @@ message: "If you use this package, please cite it."
 type: software
 
 authors:
-	- family-names: Thi-Kim Nguyen
+- family-names: Thi-Kim Nguyen
 given-names: Yen
 orcid: https://orcid.org/0000-0001-7111-031X
 
