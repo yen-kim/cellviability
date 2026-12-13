@@ -1,8 +1,5 @@
 ---
 output: github_document
-editor_options: 
-  markdown: 
-    wrap: 72
 ---
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
@@ -19,38 +16,28 @@ knitr::opts_chunk$set(
 # cellviability <img src="man/figures/logo.png" width="175" height="200" align="right"/>
 
 <!-- badges: start -->
-
-<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg>](<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml>)
-
-<https://img.shields.io/badge/lifecycle-experimental-orange.svg>](<https://lifecycle.r-lib.org/articles/stages.html>)
-
-<https://zenodo.org/badge/DOI/10.5281/zenodo.21820265.svg>](<https://doi.org/10.5281/zenodo.21820265>)
-
+[![R-CMD-check](https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml){target=_blank}
+[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental){target=_blank}
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21820265.svg)](https://doi.org/10.5281/zenodo.21808255){target=_blank}
 <!-- badges: end -->
 
-An R toolkit for analyzing cell viability experiments, including
-dose-response modelling, IC50 estimation, statistical testing, data
-visualization, and drug combination synergy analysis.
+An R toolkit for analyzing cell viability experiments, including dose-response modelling, IC50 estimation, statistical testing, data visualization, and drug combination synergy analysis.
 
-`cellviability` is designed to facilitate the analysis of cell-based
-drug screening experiments. The package provides functions for fitting
-dose-response models, estimating IC50 values, visualizing regression
-curves, comparing treatment groups, and evaluating drug synergy using
-commonly used pharmacological models.
+`cellviability` is designed to facilitate the analysis of cell-based drug screening experiments. 
+The package provides functions for fitting dose-response models, estimating IC50 values, visualizing regression curves, comparing treatment groups, and evaluating drug synergy using commonly used pharmacological models.
 
 ## Features
-
--   Fit four-parameter log-logistic (4PL) dose-response models
--   Estimate IC50 values for single and multiple samples
--   Generate publication-ready dose-response plots
--   Compare cell viability across treatment groups
--   Calculate global and pairwise p-values
--   Add IC50 and p-value annotations to plots
--   Evaluate drug-combination synergy (using ZIP, HSA, Bliss, Loewe)
+- Fit four-parameter log-logistic (4PL) dose-response models
+- Estimate IC50 values for single and multiple samples
+- Generate publication-ready dose-response plots
+- Compare cell viability across treatment groups
+- Calculate global and pairwise p-values
+- Add IC50 and p-value annotations to plots
+- Evaluate drug-combination synergy (using ZIP, HSA, Bliss, Loewe)
 
 ## Installation
 
-To install the development version from GitHub:
+To get the latest in-development features, install the development version from GitHub:
 
 ``` r
 if (!requireNamespace("devtools", quietly = TRUE)) {
@@ -60,54 +47,41 @@ if (!requireNamespace("devtools", quietly = TRUE)) {
 devtools::install_github("yen-kim/cellviability")
 ```
 
-After the first Zenodo release, the package will also be available
-through a DOI-linked software archive.
+This package is also accessible for download via Zenodo at [https://doi.org/10.5281/zenodo.21808255](https://doi.org/10.5281/zenodo.21808255){target=_blank}.
 
 ## Main Functions
-
 ### Dose-Response Modelling
-
--   `get_fitting_model_single()`
-    -   Fits a four-parameter log-logistic (LL.4) model.
-    -   Estimates IC50 values.
-    -   Returns fitted curve predictions and prediction tables for
-        visualization.
--   `get_fitting_model_multiple()`
-    -   Fits multiple LL.4 models simultaneously.
-    -   Calculates IC50 values for all samples.
-    -   Returns fitted curve predictions and prediction tables for
-        visualization.
+- `get_fitting_model_single()`
+    - Fits a four-parameter log-logistic (LL.4) model.
+    - Estimates IC50 values.
+    - Returns fitted curve predictions and prediction tables for visualization.
+- `get_fitting_model_multiple()`
+    - Fits multiple LL.4 models simultaneously.
+    - Calculates IC50 values for all samples.
+    - Returns fitted curve predictions and prediction tables for visualization.
 
 ### Visualization
-
--   `draw_linear_regression()`
-    -   Generates dose-response plots for a single sample.
--   `draw_linear_regression_multiple()`
-    -   Generates dose-response plots for multiple samples.
--   `add_IC50()`
-    -   Adds IC50 reference lines and labels to plots.
--   `add_pvalue()`
-    -   Adds pairwise p-value annotations to plots.
+- `draw_linear_regression()`: Generates dose-response plots for a single sample.
+- `draw_linear_regression_multiple()`: Generates dose-response plots for multiple samples.
+- `add_IC50()`: Adds IC50 reference lines and labels to plots.
+- `add_pvalue()`: Adds pairwise p-value annotations to plots.
 
 ### Statistical Testing
-
--   `get_pvalue()`
-    -   Performs ANOVA or Kruskal-Wallis testing.
-    -   Performs pairwise comparisons between groups.
-    -   Returns global and pairwise p-values.
+- `get_pvalue()`
+    - Performs ANOVA or Kruskal-Wallis testing.
+    - Performs pairwise comparisons between groups.
+    - Returns global and pairwise p-values.
 
 ### Drug Synergy Analysis
-
--   `get_synergistic()`
-    -   Calculates synergy scores using:
-        -   ZIP
-        -   HSA
-        -   Bliss
-        -   Loewe
-    -   Generates heatmaps, contour plots, and surface plots.
+- `get_synergistic()`
+    - Calculates synergy scores using:
+        - ZIP
+        - HSA
+        - Bliss
+        - Loewe
+    - Generates heatmaps, contour plots, and surface plots.
 
 ## Included Example Datasets
-
 The package includes synthetic datasets for demonstration and testing:
 
 | Dataset                     | Description                       |
@@ -122,7 +96,6 @@ The package includes synthetic datasets for demonstration and testing:
 | sample_pvalue_multiple      | Example p-value analysis          |
 
 ## Example Workflow
-
 ### Single Dose-Response Analysis
 
 ``` r
@@ -233,19 +206,10 @@ synergy_res$plot_zip
 
 If you use `cellviability` in your research, please cite:
 
-> Nguyen YTK, Le-Huynh TL, Theilgaard-Monch K.\
-> cellviability: Tools for Cell Viability Analysis.\
-> Zenodo.\
-> <https://doi.org/10.5281/zenodo.21820265>
-
-The DOI will be added after the first Zenodo release.
+> Nguyen, Y. T.-K., Le-Huynh, T.-L., & Theilgaard-Monch, K. (2026). cellviability: Tools for Cell Viability Analysis. [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.21808255](https://doi.org/10.5281/zenodo.21808255){target=_blank}
 
 ## License
-
 MIT License.
 
 ## Acknowledgements
-
-This R package was produced with support from the [Copenhagen
-University](https://www.ku.dk/en) through the [DISCOVER PhD
-program](https://discover.ku.dk).
+This R package was produced with support from the [Copenhagen University](https://www.ku.dk/en){target=_blank} through the [DISCOVER PhD program](https://discover.ku.dk){target=_blank}.

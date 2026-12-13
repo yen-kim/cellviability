@@ -5,13 +5,18 @@
 
 <!-- badges: start -->
 
-<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg>\](<https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml>)
-
-<https://img.shields.io/badge/lifecycle-experimental-orange.svg>\](<https://lifecycle.r-lib.org/articles/stages.html>)
-
-<https://zenodo.org/badge/DOI/10.5281/zenodo.21820265.svg>\](<https://doi.org/10.5281/zenodo.21820265>)
-
-<!-- badges: end -->
+<a
+href="https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml"
+target="_blank"><img
+src="https://github.com/yen-kim/cellviability/actions/workflows/R-CMD-check.yaml/badge.svg"
+alt="R-CMD-check" /></a>
+<a href="https://lifecycle.r-lib.org/articles/stages.html#experimental"
+target="_blank"><img
+src="https://img.shields.io/badge/lifecycle-experimental-orange.svg"
+alt="Lifecycle: experimental" /></a>
+<a href="https://doi.org/10.5281/zenodo.21808255" target="_blank"><img
+src="https://zenodo.org/badge/DOI/10.5281/zenodo.21820265.svg"
+alt="DOI" /></a> <!-- badges: end -->
 
 An R toolkit for analyzing cell viability experiments, including
 dose-response modelling, IC50 estimation, statistical testing, data
@@ -35,7 +40,8 @@ commonly used pharmacological models.
 
 ## Installation
 
-To install the development version from GitHub:
+To get the latest in-development features, install the development
+version from GitHub:
 
 ``` r
 if (!requireNamespace("devtools", quietly = TRUE)) {
@@ -45,8 +51,9 @@ if (!requireNamespace("devtools", quietly = TRUE)) {
 devtools::install_github("yen-kim/cellviability")
 ```
 
-After the first Zenodo release, the package will also be available
-through a DOI-linked software archive.
+This package is also accessible for download via Zenodo at
+<a href="https://doi.org/10.5281/zenodo.21808255"
+target="_blank">https://doi.org/10.5281/zenodo.21808255</a>.
 
 ## Main Functions
 
@@ -65,14 +72,12 @@ through a DOI-linked software archive.
 
 ### Visualization
 
-- `draw_linear_regression()`
-  - Generates dose-response plots for a single sample.
-- `draw_linear_regression_multiple()`
-  - Generates dose-response plots for multiple samples.
-- `add_IC50()`
-  - Adds IC50 reference lines and labels to plots.
-- `add_pvalue()`
-  - Adds pairwise p-value annotations to plots.
+- `draw_linear_regression()`: Generates dose-response plots for a single
+  sample.
+- `draw_linear_regression_multiple()`: Generates dose-response plots for
+  multiple samples.
+- `add_IC50()`: Adds IC50 reference lines and labels to plots.
+- `add_pvalue()`: Adds pairwise p-value annotations to plots.
 
 ### Statistical Testing
 
@@ -218,12 +223,10 @@ synergy_res$plot_zip
 
 If you use `cellviability` in your research, please cite:
 
-> Nguyen YTK, Le-Huynh TL, Theilgaard-Monch K.  
-> cellviability: Tools for Cell Viability Analysis.  
-> Zenodo.  
-> <https://doi.org/10.5281/zenodo.21820265>
-
-The DOI will be added after the first Zenodo release.
+> Nguyen, Y. T.-K., Le-Huynh, T.-L., & Theilgaard-Monch, K. (2026).
+> cellviability: Tools for Cell Viability Analysis. \[Computer
+> software\]. Zenodo. <a href="https://doi.org/10.5281/zenodo.21808255"
+> target="_blank">https://doi.org/10.5281/zenodo.21808255</a>
 
 ## License
 
@@ -231,6 +234,8 @@ MIT License.
 
 ## Acknowledgements
 
-This R package was produced with support from the [Copenhagen
-University](https://www.ku.dk/en) through the [DISCOVER PhD
-program](https://discover.ku.dk).
+This R package was produced with support from the
+<a href="https://www.ku.dk/en" target="_blank">Copenhagen University</a>
+through the
+<a href="https://discover.ku.dk" target="_blank">DISCOVER PhD
+program</a>.

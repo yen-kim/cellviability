@@ -1,0 +1,59 @@
+authors:
+  footer:
+    roles: [cre, aut]
+    text: "Developed by"
+  sidebar:
+    roles: [aut, sad, fnd]
+  Yen Thi-Kim Nguyen:
+    href: https://yen-kim.github.io/yennguyen.github.io/
+  Truc-Ly Le-Huynh:
+    href: https://lehuynh.rbind.io/
+  Kim Theilgaard-Monch:
+    href: https://portal.findresearcher.sdu.dk/en/persons/ktmoench/
+
+url: https://yen-kim.github.io/cellviability/
+template:
+  bootstrap: 5
+  includes:
+    after_body: |
+      <script>
+      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+        if (a.hostname !== location.hostname) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+      </script>
+
+reference:
+- title: Dose-Response Modelling
+  contents:
+  - get_fitting_model_single
+  - get_fitting_model_multiple
+
+- title: Statistical Testing
+  contents:
+  - get_pvalue
+
+- title: Drug Synergy Analysis
+  contents:
+  - get_synergistic
+
+- title: Visualization
+  contents:
+  - draw_linear_regression
+  - draw_linear_regression_multiple
+  - add_IC50
+  - add_pvalue
+
+- title: Sample datasets
+  contents:
+  - sample_df_multiple
+  - sample_df_single
+  - sample_df_synergy
+  - sample_fit_multiple_results
+  - sample_fit_single_results
+  - sample_plot_multiple
+  - sample_plot_single
+  - sample_pvalue_multiple
+
